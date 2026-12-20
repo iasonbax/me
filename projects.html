@@ -1,32 +1,46 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Projects – Iason Baxmann</title>
+    <title>Projects — Iason Baxmann</title>
 </head>
+
 <body>
     <main>
         <h1>Projects</h1>
 
-        <h2>Research: Faster local AI on macOS</h2>
-        <p>How fast can a local AI model react if it only sees what changed on screen? I built mlx-delta-cua to test that on Apple Silicon using MLX and an off-the-shelf vision model.</p>
-        <p>In a live macOS dialog benchmark, the prototype handled 15 of 17 dialogs and averaged 1.50 seconds per step. The full-screen baseline handled 1 of 17 and averaged 4.51 seconds per step.</p>
-        <p><a href="https://github.com/iasonbax/mlx-delta-cua">Source code</a> · <a href="https://github.com/iasonbax/mlx-delta-cua#live-demo">Demo and benchmark</a></p>
+        <h2>mlx-delta-cua</h2>
 
-        <h2>Contributions</h2>
-        <p><a href="https://de.linkedin.com/company/aidia-gmbh">aidia</a> — I contribute to a closed-source software project.</p>
-        <p><a href="https://github.com/bfbm-solutions">bfbm-solutions</a> — I co-founded the company, where we built software and infrastructure for clients.</p>
+        <p>Turns out, local AI models don't need to look at the entire screen every time.</p>
 
-        <p><a href="https://github.com/iasonbax?tab=repositories">More projects on GitHub</a></p>
+        <p>Built a prototype using MLX on Apple Silicon.
+            In a live macOS dialog benchmark, it handled 15 of 17 dialogs
+            at 1.50 seconds per step, compared to 1 of 17
+            at 4.51 seconds per step for the full-screen baseline.</p>
+
+        <a href="https://github.com/iasonbax/mlx-delta-cua">Source code</a>
+
+        <h2>aidia</h2>
+
+        <p>Contributing to closed-source software. Can't show much.</p>
+
+        <h2>bfbm-solutions</h2>
+
+        <p>Co-founded a company. Built software and infrastructure
+            for about a year and a half.</p>
+
+        <p><a href="https://github.com/iasonbax">Other things on GitHub.</a></p>
     </main>
 
     <footer>
-        <nav aria-label="Main navigation">
-            <a href="index.html">About me</a>&nbsp;&nbsp;&nbsp;
-            <a href="projects.html" aria-current="page">Projects</a>&nbsp;&nbsp;&nbsp;
-            <a href="contact.html">Contact</a>
+        <nav>
+            <a href="index.html">about</a> /
+            <a href="projects.html">projects</a> /
+            <a href="contact.html">contact</a>
         </nav>
     </footer>
 </body>
+
 </html>

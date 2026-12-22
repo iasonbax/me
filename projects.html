@@ -11,6 +11,18 @@
     <main>
         <h1>Projects</h1>
 
+        <h2>mlx-delta-audio</h2>
+
+        <p>Turns out, local voice models don't need to wait until you stop talking.</p>
+
+        <p>Built a prototype that feeds speech into an unmodified Gemma 4 model
+            while I'm still speaking, using MLX on Apple Silicon.
+            On three recorded voice commands, it started answering 23 milliseconds
+            after detecting the end of speech, compared to 351 milliseconds
+            for the wait-then-process baseline, with the same result.</p>
+
+        <a href="https://github.com/iasonbax/mlx-delta-audio">Source code</a>
+
         <h2>mlx-delta-cua</h2>
 
         <p>Turns out, local AI models don't need to look at the entire screen every time.</p>
